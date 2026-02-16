@@ -1,15 +1,1 @@
-{
-  "versionCode": 2147483647,
-  "versionName": "2.25.36.73",
-  "Msg": "GBWhatsApp Pro V26.99
-
-👤 Now you can personalize your profile even more! 😊 The cover photo feature for profiles is now available, 
-giving you an extra chance to showcase your unique style. 😎
-
-🔔 Stay updated with your friends! 🔔 A new feature allows you to receive notifications when any contact posts a new status. 
-Never miss out on the latest updates and moments! 🎉
-
-📇 New icons for easier navigation! 📲 We've added icons next to options on the main screen and in the 
-chat screen, allowing you to navigate between choices faster and more easily. ⚡️.",
-  "downloadLink": "https://t.me/VO_SH"
-}
+{'ver1':'26', 'ver2':'95', 'ver3':'\nâ€¢ [new update].\nâ€¢ It contains many great new features.\nâ€¢ More important fixes and improvements.\nâ€¢ [طھط­ط¯ظٹط« ط¬ط¯ظٹط¯ ظ…ظ…طھط¹].\nâ€¢ ظٹط­طھظˆظٹ ط¹ظ„ظ‰ ط§ظ„ط¹ط¯ظٹط¯ ظ…ظ† ط§ظ„ظ…ط²ط§ظٹط§ ط§ظ„ط¬ط¯ظٹط¯ ط§ظ„ط±ط§ط¦ط¹ط©.\nâ€¢ ظ…ط²ظٹط¯ ط¥طµظ„ط§ط­ط§طھ ظˆطھط­ط³ظٹظ†ط§طھ ط£ط®ط±ظ‰ ظ…ظ‡ظ…ط©.\n' , 'dli':'https://app.9aleh.com/2025/06/gbwhatsapp.html'}
